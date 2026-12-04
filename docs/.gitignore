@@ -1,0 +1,11 @@
+
+# Archivos temporales
+*.log
+.DS_Store
+Thumbs.db
+
+# Dependencias de Node.js
+node_modules/
+
+# Configuraciones privadas
+.env
