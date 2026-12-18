@@ -7,6 +7,8 @@ Plantilla del TP8 de Software II: una app web súper básica para controlar el r
 - `index.html`: la estructura de la página.
 - `styles.css`: los estilos. Está casi vacío: el diseño lo hacés vos.
 - `app.js`: el comportamiento de los botones.
+- `package.json`: las dependencias y el comando de inicio del proyecto.
+- `server.js`: el servidor que conecta la web con MQTT.
 
 ## Cómo verla
 
