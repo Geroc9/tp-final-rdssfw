@@ -1,0 +1,13 @@
+{
+  "name": "tp10-yolo-control",
+  "version": "1.0.0",
+  "description": "Panel web de control para TP10 YoLo con Express y MQTT",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "mqtt": "^5.10.0"
+  }
+}
