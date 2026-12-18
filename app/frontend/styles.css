@@ -1,0 +1,124 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  background-color: #ffffff;
+  color: #111111;
+}
+
+.contenedor {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+h1 {
+  margin-top: 0;
+  margin-bottom: 20px;
+  font-size: 1.8rem;
+}
+
+h2 {
+  margin-top: 0;
+  margin-bottom: 12px;
+  font-size: 1.15rem;
+}
+
+.panel {
+  background-color: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+#visor-video {
+  display: block;
+  width: 100%;
+  max-height: 450px;
+  object-fit: contain;
+  background-color: #000000;
+  border-radius: 6px;
+}
+
+.botonera.cruceta {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(95px, 1fr));
+  grid-template-areas:
+    ". arriba ."
+    "izquierda centro derecha"
+    ". abajo .";
+  gap: 10px;
+  max-width: 380px;
+  margin: 0 auto;
+}
+
+button {
+  padding: 12px 18px;
+  font-size: 1rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background-color: #111111;
+  color: #ffffff;
+}
+
+.botonera.cruceta button {
+  width: 100%;
+  min-height: 54px;
+}
+
+button:hover:not(:disabled) {
+  background-color: #333333;
+}
+
+button.btn-stop {
+  background-color: #dc2626;
+}
+
+button.btn-stop:hover:not(:disabled) {
+  background-color: #b91c1c;
+}
+
+button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.btn-arriba {
+  grid-area: arriba;
+}
+
+.btn-abajo {
+  grid-area: abajo;
+}
+
+.btn-izquierda {
+  grid-area: izquierda;
+}
+
+.btn-derecha {
+  grid-area: derecha;
+}
+
+.btn-centro {
+  grid-area: centro;
+}
+
+#texto-estado {
+  margin: 0;
+  padding: 12px;
+  background-color: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  color: #111111;
+  font-weight: bold;
+}
+
+#caja-respuesta {
+  display: none;
+}
